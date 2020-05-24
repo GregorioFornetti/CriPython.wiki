@@ -6,6 +6,7 @@ No programa, até o momento, no menu principal existem 5 opções selecionáveis
 3. Ajuda.
 4. Testes automatizados.
 5. Finalizar.
+oi
 
 ## 1- Criar mensagem criptografada.
 
