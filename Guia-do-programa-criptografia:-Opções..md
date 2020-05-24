@@ -8,4 +8,5 @@ No programa, até o momento, no menu principal existem 5 opções selecionáveis
 5. Finalizar.
 
 ## 1- Criar mensagem criptografada.
-
+![Criptografias_ Tela principal 24_05_2020 00_07_28](https://user-images.githubusercontent.com/63006135/82744898-c79d2600-9d54-11ea-9aba-c757a383ef1f.png)
+Para upload em imagem, fazer isso na issue e dps passar para cá
