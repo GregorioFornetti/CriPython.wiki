@@ -1,4 +1,5 @@
 # Guia do programa criptografia: Opções.
+
 ![Anotação 2020-05-24 192236 - Copia (5)](https://user-images.githubusercontent.com/63006135/82766753-dbe62f00-9df7-11ea-8870-8f57efcebb27.png)
 
 Nesse tópico, será explicado de forma mais completa cada opção do menu principal (imagem da tela principal mostrado logo acima).
@@ -13,6 +14,7 @@ No programa, até o momento, existem 5 opções selecionáveis no menu principal
 
 ## 1- Criar mensagem criptografada.
 Ao clicar na primeira opção da tela principal, você será redirecionado a uma nova aba parecida com essa:
+
 ![Anotação 2020-05-24 003714 - Copia](https://user-images.githubusercontent.com/63006135/82766938-a6424580-9df9-11ea-8992-3fa7e2e48551.png)
 
 Na imagem acima, cada componente da nova aba estão demarcados com um retângulo vermelho e um número de referência. Explicando cada componente dessa nova aba, temos:
@@ -27,6 +29,7 @@ Na imagem acima, cada componente da nova aba estão demarcados com um retângulo
 
 ## 2- Traduzir mensagem encriptada.
 Ao clicar na segunda opção da tela principal, você será redirecionado a uma nova janela parecida com essa:
+
 ![Anotação 2020-05-24 192547 - Copia](https://user-images.githubusercontent.com/63006135/82767602-2cad5600-9dff-11ea-9879-59d24d51a68c.png)
 
 Na imagem acima, cada componente da nova aba estão demarcados com um retângulo vermelho e um número de referência, do mesmo jeito que foi mostrado no exemplo anterior. Explicando cada componente dessa nova aba, temos:
@@ -41,6 +44,7 @@ Na imagem acima, cada componente da nova aba estão demarcados com um retângulo
 
 ## 3- Ajuda.
 Ao clicar na terceira opção da tela principal, uma nova janela será aberta, parecida com a imagem abaixo:
+
 ![Anotação 2020-05-24 192547a](https://user-images.githubusercontent.com/63006135/82767696-cffe6b00-9dff-11ea-8f38-37dc3fb5734f.png)
 
 Da mesma forma que nos outros exemplos, na imagem estão demarcados cada componentes dessa nova aba. Explicando cada elemento demarcado, temos:
@@ -51,6 +55,7 @@ Da mesma forma que nos outros exemplos, na imagem estão demarcados cada compone
 
 ## 4- Testes automatizados.
 Ao clicar na quarta opção da tela principal, você será enviado para outra janela, igual á imagem abaixo:
+
 ![Anotação 2020-05-24 192547b](https://user-images.githubusercontent.com/63006135/82767675-a34a5380-9dff-11ea-9d44-722f6ff40ae9.png)
 
 No único retângulo demarcado na foto, temos:
