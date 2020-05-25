@@ -4,11 +4,12 @@
 Nesse tópico, será explicado de forma mais completa cada opção do menu principal (imagem da tela principal mostrado logo acima).
 
 No programa, até o momento, existem 5 opções selecionáveis no menu principal, cada uma com uma função diferente que serão explicadas separadamente logo abaixo. As opções disponíveis no momento são:
-1. [Criar mensagem criptografada.]()
-2. Traduzir mensagem criptografada.
-3. Ajuda.
-4. Testes automatizados.
-5. Finalizar programa.
+1. [Criar mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#1--criar-mensagem-criptografada
+)
+2. [Traduzir mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#2--traduzir-mensagem-encriptada)
+3. [Ajuda.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#3--ajuda)
+4. [Testes automatizados.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#4--testes-automatizados)
+5. [Finalizar programa.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#5--finalizar-programa)
 
 ## 1- Criar mensagem criptografada.
 Ao clicar na primeira opção da tela principal, você será redirecionado a uma nova aba parecida com essa:
