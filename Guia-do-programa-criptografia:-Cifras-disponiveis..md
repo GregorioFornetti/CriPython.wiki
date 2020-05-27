@@ -6,4 +6,4 @@ Para saber mais sobre cada cifra disponível e como foram implementadas, abaixo 
 ## Links
 1- [Wiki __cifra de cesar__](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Cifra-de-substitui%C3%A7%C3%A3o-simples.)
 
-2- [Wiki __Substituição simples__]()
+2- [Wiki __Substituição simples__](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Cifra-de-cesar.)
