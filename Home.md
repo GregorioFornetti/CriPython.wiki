@@ -1,2 +1,6 @@
 # Guia do programa criptografia.
-Nessa pagina, será explicado de forma mais completa o funcionamento de cada parte do programa, como cada opção disponível no menu principal e a implementação e funcionalidade de cada cifra implementada.
+Nessa wiki, será explicado de forma mais completa o funcionamento de cada parte do programa, como cada opção disponível no menu principal e a implementação e funcionalidade de cada cifra implementada. Abaixo estão alguns links importantes.
+
+## Links
+[__Cifras disponiveis__]()
+[__Wiki das opções do menu__]()
