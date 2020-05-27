@@ -3,4 +3,5 @@ Nessa wiki, será explicado de forma mais completa o funcionamento de cada parte
 
 ## Links
 [__Cifras disponiveis__]()
-[__Wiki das opções do menu__]()
+
+[__Wiki das opções do menu__](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.)
