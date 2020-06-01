@@ -1,5 +1,5 @@
 # Cifras disponíveis.
-Até o momento, no programa, existem apenas 2 cifras: __cifra de cesar e cifra de substituição simples.__
+Até o momento, no programa, existem apenas 2 cifras: __cifra de César, cifra de substituição simples e cifra de Vigenère__
 
 Para saber mais sobre cada cifra disponível e como foram implementadas, abaixo estão disponíveis alguns links que levam você até a wiki de alguma das cifras.
 
