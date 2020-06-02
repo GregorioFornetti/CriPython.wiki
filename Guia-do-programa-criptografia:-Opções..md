@@ -13,7 +13,7 @@ No programa, até o momento, existem 6 opções selecionáveis no menu principal
 3. [Ajuda.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#3--ajuda)
 4. [Testes automatizados.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#4--testes-automatizados)
 5. [Força bruta: Cifra de César](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#5---for%C3%A7a-bruta-cifra-de-c%C3%A9sar)
-6. [Finalizar programa.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#5--finalizar-programa)
+6. [Finalizar programa.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#6--finalizar-programa)
 
 ## 1- Criar mensagem criptografada.
 Ao clicar na primeira opção da tela principal, você será redirecionado a uma nova aba parecida com essa:
