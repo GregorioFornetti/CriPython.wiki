@@ -1,16 +1,19 @@
 # Guia do programa criptografia: Opções.
 
-![Anotação 2020-05-24 192236 - Copia (5)](https://user-images.githubusercontent.com/63006135/82766753-dbe62f00-9df7-11ea-8870-8f57efcebb27.png)
+![Anotação 2020-05-24 192236 - Copia (5)](https://user-images.githubusercontent.com/63006135/83539274-33a62980-a4cd-11ea-9927-ff2c0b2a1fe3.png)
+
+__Observação:__ O programa teve algumas mudanças no layout, o mais recente layout está mostrado logo acima. Algumas imagens disponíveis logo abaixo estão desatualizadas (imagens dos tópicos 1 a 4).
 
 Nesse tópico, será explicado de forma mais completa cada opção do menu principal (imagem da tela principal mostrado logo acima).
 
-No programa, até o momento, existem 5 opções selecionáveis no menu principal, cada uma com uma função diferente que serão explicadas separadamente logo abaixo. As opções disponíveis no momento são:
+No programa, até o momento, existem 6 opções selecionáveis no menu principal, cada uma com uma função diferente que serão explicadas separadamente logo abaixo. As opções disponíveis no momento são:
 1. [Criar mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#1--criar-mensagem-criptografada
 )
 2. [Traduzir mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#2--traduzir-mensagem-encriptada)
 3. [Ajuda.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#3--ajuda)
 4. [Testes automatizados.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#4--testes-automatizados)
-5. [Finalizar programa.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#5--finalizar-programa)
+5. [Força bruta: Cifra de César]()
+6. [Finalizar programa.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#5--finalizar-programa)
 
 ## 1- Criar mensagem criptografada.
 Ao clicar na primeira opção da tela principal, você será redirecionado a uma nova aba parecida com essa:
@@ -62,5 +65,16 @@ No único retângulo demarcado na foto, temos:
 
 1- __Testes__: ao clicar no botão "Testar", será realizado uma série de testes no programa, para verificar se todas as cifras estão funcionando. Todos os testes serão mostrados na região do retângulo vermelho.
 
-## 5- Finalizar programa.
+## 5 - Força bruta: Cifra de césar
+Ao clicar nessa opção, você será redirecionado para essa aba (mostrada logo abaixo):
+
+![Aba](https://user-images.githubusercontent.com/63006135/83543691-2d1ab080-a4d3-11ea-86d3-11c7cb0fa0be.png)
+
+Nas áreas demarcadas, temos:
+
+1-__Mensagem encriptada:__ Região que o usuário pode escrever uma mensagem. Ao clicar no botão testar com uma mensagem escrita, serão testadas todas as chaves possíveis da cifra de César. Caso a mensagem digitada pelo usuário seja encriptada por essa cifra, em algum dos testes sairá a mensagem traduzida.
+
+2- __Output:__ Região que será mostrado todos os testes realizados. São 26 testes no totais (cada um testando uma chave diferente).
+
+## 6- Finalizar programa.
 Como o nome já diz, ao clicar nessa opção (opção 5), o programa será fechado.
