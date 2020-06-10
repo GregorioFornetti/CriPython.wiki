@@ -16,7 +16,7 @@ __Ex 1:__ Considerando a chave atual como sendo "!" (valor = 33) e a letra da me
 
 __Ex 2:__ Considerando a chave atual como sendo "c" (valor = 99) e a letra da mensagem como "m" (valor = 109), teremos "ò" (valor = 242 = 34 + 99 + 109) como caractere encriptado.
 
-__Ex 3:__ Considerando a chave atual como sendo "é" (valor = 233) e a letra da mensagem como "Ƕ" (valor = 502), teremos "!" (valor = 33 = 34 + 233 + 502 - 736) como caractere encriptado. Houve a subtração de 736 no valor final para que o valor atual desse uma "volta" na tabela, voltando para o inicio é 32. ( como ele passou o valor final por 2 pontos, ele anda mais um depois que der uma "volta").
+__Ex 3:__ Considerando a chave atual como sendo "é" (valor = 233) e a letra da mensagem como "Ƕ" (valor = 502), teremos "!" (valor = 33 = 34 + 233 + 502 - 736) como caractere encriptado. Houve a subtração de 736 no valor final para que o valor atual desse uma "volta" na tabela, voltando para o inicio que é 32. ( como ele passou o valor final por 2 pontos, ele anda mais um depois que der uma "volta").
 
 ## Implementação
 Esse tipo de cifra foi implementado em um arquivo chamado "vigenere.py" em 3 funções diferentes, que serão explicados logo abaixo:
