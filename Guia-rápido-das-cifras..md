@@ -2,11 +2,11 @@
 Nessa página terá um guia rápido sobre cada cifra. Nesse guia rápido terá as __chaves disponíveis__ para cada cifra, uma __breve explicação__ sobre cada cifra e __alguns exemplos__.
 Cifras disponíveis:
 
-[Cifra de César]()
+[Cifra de César](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-r%C3%A1pido-das-cifras.#cifra-de-c%C3%A9sar)
 
-[Cifra de Substituição simples]()
+[Cifra de Substituição simples](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-r%C3%A1pido-das-cifras.#substitui%C3%A7%C3%A3o-simples)
 
-[Cifra de Vigenère]()
+[Cifra de Vigenère](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-r%C3%A1pido-das-cifras.#cifra-de-vigen%C3%A8re)
 
 ## Cifra de César
 A cifra de césar nos dois modos disponíveis atualmente (vários caracteres e apenas letras) __aceita como chave números inteiros e positivos__. A chave representará quantos caracteres devem ser movidos a letra atual, voltando para o inicio se passar do ultimo valor (que depende do modo da cifra).
