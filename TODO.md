@@ -12,5 +12,5 @@
 - [ ] revisar vigenere
 - [x] revisar cifras disponiveis
 - [x] revisar opções
-- [ ] revisar guia rapido
+- [x] revisar guia rapido
 - [x] revisar cifra disponiveis
