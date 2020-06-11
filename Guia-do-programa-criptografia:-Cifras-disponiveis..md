@@ -1,7 +1,7 @@
 # Cifras disponíveis.
-Até o momento, no programa, existem apenas 2 cifras: __cifra de César, cifra de substituição simples e cifra de Vigenère__
+Até o momento, no programa, existem __3__ cifras: __cifra de César, cifra de substituição simples e cifra de Vigenère__
 
-Para saber mais sobre cada cifra disponível e como foram implementadas, abaixo estão disponíveis alguns links que levam você até a wiki de alguma das cifras.
+Para saber mais sobre cada cifra disponível e como foram implementadas, logo abaixo estão disponíveis alguns links que levam você até guias específicos das cifras.
 
 ## Links
 1- [Wiki __cifra de César__](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Cifra-de-cesar.)
