@@ -5,4 +5,12 @@
 - [x] Criar a wiki da cifra Vigenère
 - [x] Fazer a aba força bruta de cifra de cesar.
 - [x] Fazer wiki das novas "cifras"
-- [ ] Fazer guia rápido de cada cifra.
+- [x] Fazer guia rápido de cada cifra.
+- [ ] Revisar home.
+- [ ] Revisar cifra de cesar
+- [ ] revisar subst. simples
+- [ ] revisar vigenere
+- [ ] revisar cifras disponiveis
+- [ ] revisar opções
+- [ ] revisar guia rapido
+- [ ] revisar cifra disponiveis
