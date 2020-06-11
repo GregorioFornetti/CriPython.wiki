@@ -7,7 +7,7 @@
 - [x] Fazer wiki das novas "cifras"
 - [x] Fazer guia rápido de cada cifra.
 - [x] Revisar home.
-- [ ] Revisar cifra de cesar
+- [x] Revisar cifra de cesar
 - [ ] revisar subst. simples
 - [ ] revisar vigenere
 - [x] revisar cifras disponiveis
