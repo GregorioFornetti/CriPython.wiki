@@ -6,11 +6,11 @@
 - [x] Fazer a aba força bruta de cifra de cesar.
 - [x] Fazer wiki das novas "cifras"
 - [x] Fazer guia rápido de cada cifra.
-- [ ] Revisar home.
+- [x] Revisar home.
 - [ ] Revisar cifra de cesar
 - [ ] revisar subst. simples
 - [ ] revisar vigenere
-- [ ] revisar cifras disponiveis
-- [ ] revisar opções
+- [x] revisar cifras disponiveis
+- [x] revisar opções
 - [ ] revisar guia rapido
-- [ ] revisar cifra disponiveis
+- [x] revisar cifra disponiveis
