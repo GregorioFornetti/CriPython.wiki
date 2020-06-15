@@ -1,5 +1,5 @@
 # TODO
-- [ ] Revisar os textos das paginas da wiki
+- [x] Revisar os textos das paginas da wiki
 - [x] Implementar a nova cifra: cifra de Vigenère.
 - [x] Implementar as cifras: cesar troca tudo e vigenere troca tudo.
 - [x] Criar a wiki da cifra Vigenère
@@ -8,8 +8,8 @@
 - [x] Fazer guia rápido de cada cifra.
 - [x] Revisar home.
 - [x] Revisar cifra de cesar
-- [ ] revisar subst. simples
-- [ ] revisar vigenere
+- [x] revisar subst. simples
+- [x] revisar vigenere
 - [x] revisar cifras disponiveis
 - [x] revisar opções
 - [x] revisar guia rapido
