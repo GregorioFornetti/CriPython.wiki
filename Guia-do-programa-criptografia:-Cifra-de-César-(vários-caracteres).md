@@ -18,14 +18,5 @@ __Ex 2:__ Considerando a chave atual como sendo "99" e a letra da mensagem como 
 
 __Ex 3:__ Considerando a chave atual como sendo "502" e a letra da mensagem como "é" (valor = 233), teremos "!" (valor = 33 = 34 + 233 + 502 - 736) como caractere encriptado. Houve a subtração de 736 no valor final para que o valor atual desse uma "volta" na tabela, voltando para o inicio que é 32. ( como ele passou o valor final por 2 pontos, ele anda mais um depois que der uma "volta").
 
-## Implementação
-Essa cifra foi escrita em um arquivo chamado "cesar.py" em 3 funções diferentes, que serão explicadas logo abaixo:
-
-1-__cesar_todos_caracteres:__ Essa função tem o objetivo de encriptar uma mensagem com a cifra de césar vários caracteres. Recebe como parâmetros chave(int), mensagem(string) e modo_tradução(bool). Caso "modo_tradução" seja verdadeiro, a função irá encaminhar os dados para outra função que traduzirá a mensagem. Caso contrário, a função continuará a execução e encriptará a mensagem passando pelos seguintes passos: verificará se a chave e a mensagem são válidas, depois irá somar o valor unicode do caractere atual com o valor da chave e filtrará o valor obtido, e por fim converterá o valor para um caractere da tabela unicode e colocando-o na mensagem final. Depois de passar por todo esse processo, a mensagem encriptada será retornada.
-
-2-__traduz_cesar:__  função que recebe uma chave como parâmetro e retorna uma chave adaptada para a tradução. Para fazer essa adaptação é preciso pegar o valor da chave antiga e utilizar a seguinte formula: tamanho_da_tabela - valor_antigo_da_chave. Com isso, a nova chave será o que falta para completar uma "volta", fazendo com que a tradução seja possível. (o tamanho da tabela é 702, ou seja, é a contagem de todos os caracteres válidos de 0 a 767).
-
-3-__traduz_todos_caracteres__: função que traduzirá a mensagem encriptada pela cifra de Vigenère vários caracteres. Recebe como parâmetros: chave_antiga (string, valor antigo da chave), mensagem, chave_traduc(chave adaptada para a tradução). Para traduzir terá um "loop" aplicando a nova chave a todos os caracteres da mensagem. Além disso, haverá alguns filtros corretores para a tradução (aumentar 34 casas caso o valor encriptado não tenha ultrapassado 127 e nem dado uma "volta" e diminuir 34 casas caso o valor encriptado tenha dado uma "volta" e ainda assim passou de 127).
-
 ## Algumas indicações
 Para entender melhor essa opção de cifra, é interessante ler mais sobre a [cifra de cesár(apenas letras)](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Cifra-de-cesar-(apenas-letras).) para entender sobre o funcionamento geral da cifra. Além disso, é interessante olhar o código de implementação da cifra que está disponível no arquivo "cesar.py" nesse repositório.
