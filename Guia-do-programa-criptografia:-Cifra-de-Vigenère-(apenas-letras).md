@@ -1,5 +1,5 @@
 # Cifra de Vigenère
-A cifra de Vigenère é uma cifra de criptografia que consiste em basicamente utilizar a Cifra de César variando de chave a cada letra lida pelo programa. Para fazer cada troca de letra na mensagem encriptada é feito a soma da letra atual da mensagem com a letra atual da chave (com A=0, B=1, C=2, ...), e desse valor é aplicado o módulo de 26 (pegar o resto da divisão de um número X por 26). Abaixo estão representadas as formulas que podem ser utilizadas para encriptação/tradução da cifra:
+A cifra de Vigenère é uma cifra de criptografia que consiste em basicamente utilizar a Cifra de César variando de chave a cada letra lida pelo programa. Para fazer cada troca de letra na mensagem encriptada é feito a soma da letra atual da mensagem com a letra atual da chave (com A=0, B=1, C=2, ...), e desse valor é aplicado o módulo de 26 (pegar o resto da divisão de um número X por 26). Agora, caso queira fazer a tradução, você deverá pegar o valor da letra da mensagem encriptada, somar 26 a esse valor e subtrair com o valor atual da chave (e aplicar o modulo de 26). Abaixo estão representadas as formulas que podem ser utilizadas para encriptação/tradução da cifra:
 
 __Formula para encriptar:__   ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/39a787a0418b972925bbdd20119f0b84433a62bb)
 
