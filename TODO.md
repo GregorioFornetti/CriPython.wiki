@@ -1,16 +1,8 @@
 # TODO
-- [x] Revisar os textos das paginas da wiki
-- [x] Implementar a nova cifra: cifra de Vigenère.
-- [x] Implementar as cifras: cesar troca tudo e vigenere troca tudo.
-- [x] Criar a wiki da cifra Vigenère
-- [x] Fazer a aba força bruta de cifra de cesar.
-- [x] Fazer wiki das novas "cifras"
-- [x] Fazer guia rápido de cada cifra.
-- [x] Revisar home.
-- [x] Revisar cifra de cesar
-- [x] revisar subst. simples
-- [x] revisar vigenere
-- [x] revisar cifras disponiveis
-- [x] revisar opções
-- [x] revisar guia rapido
-- [x] revisar cifra disponiveis
+- [ ] Atualizar menu ajuda
+- [ ] Atualizar wiki cesar
+- [ ] Atualizar wiki vigenere
+- [ ] Atualizar wiki subst simples
+- [ ] Tentar colocar botão limpar
+- [ ] Tentar fazer um força bruta mais inteligente
+- [ ] Colocar o menu opções
