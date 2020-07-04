@@ -1,6 +1,6 @@
-Existem dois tipos de Cifra de Vigenère nesse programa até o momento. Abaixo estão os links para a explicação de cada uma dessas opções.
 
 ## Links
+Existem dois tipos de Cifra de Vigenère nesse programa até o momento. Abaixo estão os links para a explicação de cada uma dessas opções.
 
 1- [apenas letras](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Cifra-de-Vigen%C3%A8re-(apenas-letras)): opção em que apenas as letras sem acentos são mudadas.
 
