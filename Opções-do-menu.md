@@ -1,4 +1,4 @@
-# Guia do programa criptografia: Opções.
+# Opções do menu
 
 ![Anotação 2020-05-24 192236 - Copia (5)](https://user-images.githubusercontent.com/63006135/83539274-33a62980-a4cd-11ea-9927-ff2c0b2a1fe3.png)
 
