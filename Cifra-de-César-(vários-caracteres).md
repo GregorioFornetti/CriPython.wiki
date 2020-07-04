@@ -1,4 +1,4 @@
-# Cifra de César (vários caracteres).
+
 Esse tipo de cifra de césar utilizará outros caracteres além de letras para a encriptação/tradução. Será utilizado, nesse tipo de criptografia, 702 caracteres que estão representado na [tabela unicode](https://unicode-table.com/pt/) dos valores 32 a 126 e 161 a 767. Para encriptar uma mensagem o caractere encriptado terá o valor unicode igual a soma do valor da chave com o valor do caractere atual da mensagem.
 
 __OBS:__ A criptografia passará por alguns filtros para resolver alguns possíveis erros. Abaixo serão explicados os funcionamentos dos filtros.
