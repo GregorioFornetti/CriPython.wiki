@@ -19,4 +19,4 @@ __Ex 3:__ Considerando a chave atual como sendo "502" e a letra da mensagem como
 As chaves disponíveis nesse modo são números inteiros positivos (igual á chave da cifra de césar apenas letras).
 
 ## Algumas indicações
-Para entender melhor essa opção de cifra, é interessante ler mais sobre a [cifra de cesár(apenas letras)](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Cifra-de-cesar-(apenas-letras).) para entender sobre o funcionamento geral da cifra. Além disso, é interessante olhar o código de implementação da cifra que está disponível no arquivo "cifra_de_cesar.py", na pasta "Cifras".
+Para entender melhor essa opção de cifra, é interessante ler mais sobre a [cifra de cesár(apenas letras)](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Cifra-de-C%C3%A9sar-(apenas-letras)..) para entender sobre o funcionamento geral da cifra. Além disso, é interessante olhar o código de implementação da cifra que está disponível no arquivo "cifra_de_cesar.py", na pasta "Cifras".
