@@ -1,4 +1,3 @@
-# Cifra de substituição simples
 
 Abaixo está uma imagem do menu da cifra de substituição simples: 
 
