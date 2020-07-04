@@ -1,4 +1,4 @@
-# Cifra de Vigenère (vários caracteres).
+
 Essa opção da cifra de Vignère ao invés de utilizar apenas o alfabeto e seus valores (A=0,B=1...) será utilizados mais caracteres para a criptografia (ao todo 702 caracteres). Esses caracteres possuem códigos que são definidos pela [tabela unicode](https://unicode-table.com/pt/). Para encriptar uma mensagem o caractere encriptado terá o valor unicode igual a soma do valor do caractere da chave com o valor do caractere da mensagem atual.
 
 __OBS:__ a encriptação e tradução passam por alguns filtros para não ocorrer nenhum erro. Esses filtros serão explicados logo abaixo.
