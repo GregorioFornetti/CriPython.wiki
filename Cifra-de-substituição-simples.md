@@ -18,6 +18,6 @@ Agora, explicando os itens marcados com um retângulo vermelho, temos:
 ## Links
 Até o momento existem 2 tipos de cifra de substituição simples: "apenas letras" e "vários caracteres". Caso queira ver informações especificas desses modos, acesse algum dos links abaixo:
 
-1 - [apenas letras]()- Trocará apenas as letras do alfabeto(tirando letras com acento).
+1 - [apenas letras](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Cifra-de-substitui%C3%A7%C3%A3o-simples-(apenas-letras))- Trocará apenas as letras do alfabeto(tirando letras com acento).
 
-2 - [vários caracteres]() - Trocará qualquer caractere imprimível desejado.
+2 - [vários caracteres](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Cifra-de-substitui%C3%A7%C3%A3o-simples-(v%C3%A1rios-caracteres)) - Trocará qualquer caractere imprimível desejado.
