@@ -6,13 +6,12 @@ __Observação:__ O programa teve algumas mudanças no layout, e o mais recente 
 Nesse tópico, será explicado de forma mais completa cada opção do menu principal (imagem da tela principal mostrado logo acima).
 
 No programa, existem 6 opções selecionáveis no menu principal, cada uma com uma função diferente que serão explicadas separadamente logo abaixo. As opções disponíveis no momento são:
-1. [Criar mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#1--criar-mensagem-criptografada
-)
-2. [Traduzir mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#2--traduzir-mensagem-encriptada)
-3. [Ajuda.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#3--ajuda)
-4. [Testes automatizados.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#4--testes-automatizados)
-5. [Força bruta: Cifra de César](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#5---for%C3%A7a-bruta-cifra-de-c%C3%A9sar)
-6. [Finalizar programa.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Guia-do-programa-criptografia:-Op%C3%A7%C3%B5es.#6--finalizar-programa)
+1. [Criar mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Op%C3%A7%C3%B5es-do-menu#1--criar-mensagem-criptografada)
+2. [Traduzir mensagem criptografada.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Op%C3%A7%C3%B5es-do-menu#2--traduzir-mensagem-encriptada)
+3. [Ajuda.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Op%C3%A7%C3%B5es-do-menu#3--ajuda)
+4. [Testes automatizados.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Op%C3%A7%C3%B5es-do-menu#4--testes-automatizados)
+5. [Força bruta: Cifra de César](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Op%C3%A7%C3%B5es-do-menu#5---for%C3%A7a-bruta-cifra-de-c%C3%A9sar)
+6. [Finalizar programa.](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Op%C3%A7%C3%B5es-do-menu#6--finalizar-programa)
 
 ## 1- Criar mensagem criptografada.
 Ao clicar na primeira opção da tela principal, você será redirecionado a uma nova aba parecida com essa:
