@@ -4,7 +4,7 @@ Essa opção da cifra de Vignère ao invés de utilizar apenas o alfabeto e seus
 __OBS:__ a encriptação e tradução passam por alguns filtros para não ocorrer nenhum erro. Esses filtros serão explicados logo abaixo.
 
 ## Filtros
-Como pode ser visto na [tabela unicode](https://unicode-table.com/pt/) existem alguns valores que não são imprimíveis, sendo importante filtra-los. No caso, esses valores estão entre: 0 a 31 e 127 a 160. Esses filtros farão o seguinte: a contagem não leva em conta o inicio da tabela como sendo o valor 0, e sim o valor 32 (toda vez que um valor der uma "volta", ou seja, passar do valor máximo, ele voltará para o valor 32). Caso o valor atual calculado seja maior que 127, será somado 34 a ele (garantindo que ele não irá entrar na "área vazia" (área não imprimível de 127 a 160).
+Como pode ser visto na tabela unicode existem alguns valores que não são imprimíveis, portanto é importante filtra-los. No caso, eles estão presentes na tabela unicode variando de 0 a 31 e 127 a 160. Esses filtros farão o seguinte: a contagem não leva em conta o inicio da tabela como sendo o valor 0, e sim o valor 32 (toda vez que um valor der uma "volta", ou seja, passar do valor máximo, ele voltará para o valor 32). Caso valor atual calculado seja maior que 127, será somado 34 a ele (garantindo que ele não irá entrar na "área vazia" (área não imprimível de 127 a 160).
 
 ## Chaves disponíveis
 Qualquer tipo de texto será aceito como chave. Até mesmo textos com caracteres especias serão aceitos.
