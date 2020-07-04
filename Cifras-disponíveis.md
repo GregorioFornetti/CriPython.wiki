@@ -1,4 +1,4 @@
-# Cifras disponíveis.
+
 Até o momento, no programa, existem __3__ cifras: __cifra de César, cifra de substituição simples e cifra de Vigenère__
 
 Para saber mais sobre cada cifra disponível e como foram implementadas, logo abaixo estão disponíveis alguns links que levam você até guias específicos das cifras.
