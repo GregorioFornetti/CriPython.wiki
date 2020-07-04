@@ -1,30 +1,27 @@
-# Substituição simples
-Essa cifra consiste em trocar cada letra do alfabeto por alguma outra letra. Por exemplo, a cifra pode trocar o 'A' por 'Z', o 'B' por 'C',o 'C' por 'T', até trocar todas as letras do alfabeto. Abaixo vai ser explicado quais chaves são válidas para essa cifra e como elas funcionam.
+
+Essa cifra consiste em trocar cada letra do alfabeto por alguma outra letra. Por exemplo, a cifra pode trocar o 'A' por 'Z', o 'B' por 'C',o 'C' por 'T', ou seja, trocar uma letra por outra qualquer que ainda não tenha sido utilizada. Abaixo vai ser explicado quais chaves são válidas para essa cifra e como elas funcionam.
 
 ## Chaves disponíveis
-As chaves disponíveis nesse programa são textos com 26 letras, cada letra não podendo ser repetida, sendo o primeiro caractere a letra que substituirá o 'A', o segundo caractere a letra que substituirá o 'B', etc. Abaixo estão alguns exemplos para que fique mais claro a funcionalidade dessa cifra.
+Nesse tipo de cifra, a chave é dividida em duas partes: "letras mensagem comum" e "letras mensagem encriptada". Na primeira parte, você deve colocar as letras da mensagem comum que você deseja trocar (apenas letras sem acentos serão válidas). Na segunda parte, você deve colocar as letras que serão colocadas no lugar dos caracteres inseridos na primeira parte. Ambas as chaves não aceitam caracteres repetidos. Caso alguma chave tenha um tamanho diferente da outra, elas serão recusadas.
+
+__OBS:__ Caracteres de caixa alta e baixa serão considerados como a mesma coisa na chave. Por exemplo, se você colocar "Aa" na chave, ela será recusada por causa da repetição. Além disso, nesse modo de criptografia se você escolher trocar uma letra por qualquer outra, ambas os tipos de caixa (caixa alta e baixa) serão trocados.
+
+__EX:__ Se você escolher que "a" será trocado por "b", "A" será trocado por "B", e se você escolher trocar "z" por "t", "Z" será trocado por "T"...
 
 ## Exemplos
-__Ex 1:__ Usando a chave "fhizdlmnavgewptubxjrqocsky" como exemplo, temos a primeira letra da chave valendo "f", então o "a" será substituído por "f", o "b" será substituído por "h", já que a segunda letra da chave é "h", o "c" se transformará em "i"...
+__EX 1:__ Considerando "abc" como valor de "Letras mensagem comum" e "def" como valor de "Letras mensagem encriptada", temos que a letra "a" se transformará em "d" na mensagem encriptada, o "b" em "e", e por fim o "c" em "f". __OBS:__ não é preciso que você preencha a troca de todas as letras do alfabeto, você pode trocar apenas as letras que você quiser.
 
-__Ex 2:__ __Mensagem:__ Tudo bem com voce ? Eu estou bem, obrigado !
+__Ex 2:__ Utilizando a parte da chave "Letras mensagem comum" como "abcdefghijklmnopqrstuvwxyz" e "Letras mensagem encriptada" como "fhizdlmnavgewptubxjrqocsky", então o "a" será substituído por "f", o "b" será substituído por "h", o "c" se transformará em "i"...
 
-__Chave:__ "fhizdlmnavgewptubxjrqocsky"
+__Ex 3:__ __Mensagem:__ Tudo bem com voce ? Eu estou bem, obrigado !
+
+__Letras mensagem comum:__"abcdefghijklmnopqrstuvwxyz"
+
+__Letras mensagem encriptada:__ "fhizdlmnavgewptubxjrqocsky"
 
 __Mensagem encriptada recebida:__ Rqzt hdw itw otid ? Dq djrtq hdw, thxamfzt !
 
-## Implementação do programa
-O código para o funcionamento dessa cifra está escrito em um arquivo chamado "subst_simples.py". Nesse arquivo existem 3 funções que serão explicadas logo abaixo:
-
-1- __teste_chave_substSimples:__ essa função verifica se a chave digitada pelo usuário é válida. Para isso, a chave passará por uma verificação que consiste em observar se não tem nenhum caractere especial e nenhuma letra repetida.
-
-2- __subst_simples:__ essa função traduzirá ou encriptará uma mensagem. Essa função tem um "loop" que verifica cada letra presente na mensagem e caso ela seja uma letra normal(não um caractere especial) ela será trocada na mensagem final. Para fazer essa troca o ASCII da letra atual da mensagem é calculado e subtraído por `valores.MIN_MINUSCULA` (caso a letra atual seja minuscula) ou `valores.MIN_MAIUSCULA` (caso a letra seja minúscula). Com esse novo valor calculado, basta adicionar ao texto final a letra que está guardada na chave com esse valor (como a chave é uma "string", é possível utilizar index para pegar uma letra, como em `chave[1]` que pegará a segunda letra da chave). Depois de fazer isso com todas as letras, a mensagem encriptada ou traduzida estará completa.
-
-3- __traduz_subst_simples:__ essa função receberá uma chave e retornará uma chave de tradução, sendo utilizada apenas se o usuário escolheu o modo de tradução. Para explicar melhor como funciona essa chave de tradução, abaixo há um exemplo. 
-
-__exemplo:__ no caso em que a chave é "fhizdlmnavgewptubxjrqocsky", para que a chave sirva para a tradução, toda vez que aparecer um "f" na mensagem encriptada ele deverá ser trocado por 'a' (já que todo 'a' foi trocado por 'f' ao encriptar), todo 'h' terá que ser trocado por 'b', etc. Então, a chave de tradução seria: "iqwelakbcsyfghvnutxopjmrzd".
-
-Para fazer o que foi mostrado no exemplo, o programa cria uma lista com 26 espaços (para poder modificar cada espaço em uma ordem não especifica). Depois um "loop" verificará cada letra na chave e seu valor no alfabeto ('a' vale 0, 'b' vale 1, etc) e a jogará em seu lugar correto na chave de tradução. Por exemplo, se a primeira letra da chave é 'z', toda vez que aparecer 'z' na mensagem encriptada é preciso troca-la por 'a' para traduzir, então, através do valor alfabético de 'z', o 'a' deverá ser colocado na posição 26 da lista (já que 'z' é a ultima letra do alfabeto). __OBS:__ a cada iteração do "loop", a letra a ser colocada anda em uma casa, ou seja, começa pelo 'a', e na ultima iteração, o 'z' é colocado na nova chave.
+__EX 4:__ Utilizando os mesmos valores dos dois exemplos anteriores como chave, temos que para a tradução o "f" será trocado por "a", o "h" será trocado por "b", o "i" se transformará em "c"... Ou seja, será feito um processo inverso de troca para que a mensagem seja traduzida.
 
 ### Algumas indicações
-Caso tenha interesse em entender melhor sobre essa cifra [clique aqui](https://pt.wikipedia.org/wiki/Cifra_de_substitui%C3%A7%C3%A3o) e veja um pouco mais sobre a cifra de substituição simples. Caso tenha duvida na implementação do código, é interessante verificar o arquivo "subst_simples.py" (arquivo que foi implementado o código), pois nele, além de ver exatamente o código que foi implementado, tem alguns comentários que podem ajudar.
+Caso tenha interesse em entender melhor sobre essa cifra [clique aqui](https://pt.wikipedia.org/wiki/Cifra_de_substitui%C3%A7%C3%A3o) e veja um pouco mais sobre a cifra de substituição simples. Caso tenha interesse em ver como esse código foi implementado em Python nesse programa, você pode acessar o arquivo "subst_simples.py" na pasta "Cifras".
