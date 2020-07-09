@@ -22,7 +22,7 @@ Nela existem 3 opções de cifras por enquanto. Selecione uma das cifras para tr
 ## 3- Utilitários.
 Ao clicar na terceira opção da tela principal, uma nova janela será aberta, parecida com a imagem abaixo:
 
-![menu adivinhadores](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Adivinhadores.PNG)
+![menu adivinhadores](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Utilitarios.PNG)
 
 Nessa janela você encontrará as opções de utilitários disponíveis no programa. Caso tenha alguma dúvida sobre o que são os utilitários nesse programa, [clique aqui]() para ir para a wiki dos utilitários.
 
