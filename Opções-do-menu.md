@@ -1,5 +1,5 @@
 
-![]()
+![tela principal](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Principal.PNG)
 
 Nesse tópico, será explicado de forma mais completa cada opção do menu principal (imagem da tela principal mostrado logo acima).
 
@@ -32,7 +32,7 @@ Ao clicar na quarta opção da tela principal, você será enviado para outra ja
 Clique no botão "testar" para realizar os testes nas cifras que estão disponíveis no programa. Após isso, todos os testes apareceram na região central da tela. Você pode utilizar esses testes como exemplos para entender melhor como funcionam algumas das cifras desse programa.
 
 ## 5 - Ajuda
-Ao clicar nessa opção você será redirecionado para a wiki do programa (essa que você está lendo agora =P).
+Ao clicar nessa opção você será redirecionado para a pagina web da wiki do programa (essa que você está lendo agora =P).
 
 ## 6- Finalizar programa.
 Como o nome já diz, ao clicar nessa opção o programa será fechado.
