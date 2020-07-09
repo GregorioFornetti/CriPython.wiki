@@ -1,9 +1,9 @@
 
 ![tela principal](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Principal.PNG)
 
-Nesse tópico, será explicado de forma mais completa cada opção do menu principal (imagem da tela principal mostrado logo acima).
+Nesse tópico, serão explicadas de forma mais completa cada opção do menu principal (imagem da tela principal mostrado logo acima).
 
-No programa, existem 6 opções selecionáveis no menu principal, cada uma com uma função diferente que serão explicadas separadamente logo abaixo. As opções disponíveis no momento são:
+No programa existem 6 opções selecionáveis no menu principal, cada uma com uma função diferente que serão explicadas separadamente logo abaixo. As opções disponíveis no momento são:
 
 ## 1- Criar mensagem criptografada.
 Ao clicar na primeira opção da tela principal, você será redirecionado a uma nova aba igual a imagem abaixo:
@@ -19,10 +19,12 @@ Ao clicar na segunda opção da tela principal, você será redirecionado a uma 
 
 Nela existem 3 opções de cifras por enquanto. Selecione uma das cifras para traduzir sua mensagem. Caso tenha alguma dúvida sobre alguma das cifras disponíveis, [clique aqui](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Cifras-dispon%C3%ADveis) para ir para a wiki das cifras.
 
-## 3- Adivinhadores.
+## 3- Utilitários.
 Ao clicar na terceira opção da tela principal, uma nova janela será aberta, parecida com a imagem abaixo:
 
 ![menu adivinhadores](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Adivinhadores.PNG)
+
+Nessa janela você encontrará as opções de utilitários disponíveis no programa. Caso tenha alguma dúvida sobre o que são os utilitários nesse programa, [clique aqui]() para ir para a wiki dos utilitários.
 
 ## 4- Testes automatizados
 Ao clicar na quarta opção da tela principal, você será enviado para outra janela, igual á imagem abaixo:
