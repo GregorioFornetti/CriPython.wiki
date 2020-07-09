@@ -4,7 +4,7 @@ Logo abaixo existe uma imagem da tela do menu "Força bruta César" com algumas 
 
 Explicando cada área demarcada na imagem, temos:
 
-1 - Escolha a opção em que deseja fazer a força bruta. __OBS:__ caso a mensagem tenha mais letras do que caracteres especias, é mais interessante utilizar o modo "apenas letras". Caso a mensagem tenha vários caracteres especiais, a melhor opção é "vários caracteres".
+1 - Escolha a opção em que deseja fazer a força bruta. __OBS:__ caso a mensagem encriptada tenha mais letras do que caracteres especias, é mais interessante utilizar o modo "apenas letras". Caso a mensagem tenha vários caracteres especiais, a melhor opção é "vários caracteres".
 
 2 - Nessa região você deve escrever a mensagem encriptada que você deseja tentar traduzir
 
