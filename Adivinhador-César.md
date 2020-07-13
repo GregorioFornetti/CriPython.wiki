@@ -47,4 +47,4 @@ X | 0,21%
 Y | 0,01%
 Z | 0,47%
 
-__OBS 4:__ Mensagens em outra linguagem não serão bem traduzidas por essa implementação, pois as análises das mensagens são feitas baseadas nas frequências das letras da língua portuguesa.
+__OBS 4:__ Mensagens em outra língua não serão bem traduzidas por essa implementação, pois as análises das mensagens são feitas baseadas nas frequências das letras da língua portuguesa.
