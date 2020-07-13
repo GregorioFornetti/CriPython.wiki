@@ -1,5 +1,5 @@
 
-Abaixo está disponível uma imagem do menu da cifra de césar:
+Abaixo está disponível uma imagem do menu da cifra de César:
 
 ![imagem tela cesar](https://raw.githubusercontent.com/GregorioFornetti/Programa-criptografia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/Cesar_Modificado.png)
 
@@ -9,7 +9,7 @@ Agora, explicando os itens marcados nos retângulos em vermelho, temos:
 
 2 - No segundo retângulo, você pode digitar uma mensagem qualquer que você deseja encriptar. Caso você esteja no modo tradução, digite nessa área a mensagem encriptada por essa cifra.
 
-3 - No terceiro retângulo, você deve digitar a chave que você deseja para a encriptação. Caso você esteja no modo tradução, digite a chave que foi utilizada para a encriptação. Para verificar as chaves disponíveis, vá no tópico de links e escolha a opção que você deseja. Lá você encontrará mais informações sobre as chaves disponíveis.
+3 - No terceiro retângulo, você deve digitar a chave que você deseja para a encriptação. Caso você esteja no modo tradução, digite a chave que foi utilizada para a encriptação. Para verificar as chaves disponíveis, vá no tópico __"links"__ e escolha a opção que você deseja. Lá você encontrará mais informações sobre as chaves disponíveis.
 
 4 - Ao clicar no botão "encriptar", caso todas as informações passadas sejam corretas (chave e mensagem), a mensagem será encriptada e aparecerá no retângulo 4. Caso esteja no modo tradução, clique no botão "traduzir" e a tradução aparecerá nessa mesma região.
 
