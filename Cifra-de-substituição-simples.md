@@ -16,7 +16,7 @@ Agora, explicando os itens marcados com um retângulo vermelho, temos:
 5 - Ao clicar no botão "encriptar", caso todas as informações passadas sejam corretas (chave e mensagem), a mensagem será encriptada e aparecerá no retângulo 5. Caso esteja no modo tradução, clique no botão "traduzir" e a tradução aparecerá nessa mesma região.
 
 ## Links
-Até o momento existem 2 tipos de cifra de substituição simples: "apenas letras" e "vários caracteres". Caso queira ver informações especificas desses modos, acesse algum dos links abaixo:
+Até o momento, existem 2 tipos de cifra de substituição simples: "apenas letras" e "vários caracteres". Caso queira ver informações especificas desses modos, abaixo estão os links para as páginas da "wiki" de cada opção:
 
 1 - [apenas letras](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Cifra-de-substitui%C3%A7%C3%A3o-simples-(apenas-letras))- Trocará apenas as letras do alfabeto(tirando letras com acento).
 
