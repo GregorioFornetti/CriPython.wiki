@@ -10,14 +10,14 @@ Ao clicar na primeira opção da tela principal, você será redirecionado a uma
 
 ![menu encriptar](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Encriptar.PNG)
 
-Nela existem 3 opções de cifras por enquanto. Selecione uma das cifras para encriptar sua mensagem. Caso tenha alguma dúvida sobre alguma das cifras disponíveis, [clique aqui](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Cifras-dispon%C3%ADveis) para ir para a wiki das cifras.
+Nessa janela existem 3 opções de cifras por enquanto. Selecione uma das cifras para encriptar sua mensagem. Caso tenha alguma dúvida sobre alguma das cifras disponíveis, [clique aqui](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Cifras-dispon%C3%ADveis) para ir para a wiki das cifras.
 
 ## 2- Traduzir mensagem encriptada.
 Ao clicar na segunda opção da tela principal, você será redirecionado a uma nova aba igual a imagem abaixo:
 
 ![menu traduzir](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Traduzir.PNG)
 
-Nela existem 3 opções de cifras por enquanto. Selecione uma das cifras para traduzir sua mensagem. Caso tenha alguma dúvida sobre alguma das cifras disponíveis, [clique aqui](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Cifras-dispon%C3%ADveis) para ir para a wiki das cifras.
+Nessa janela existem 3 opções de cifras por enquanto. Selecione uma das cifras para traduzir sua mensagem. Caso tenha alguma dúvida sobre alguma das cifras disponíveis, [clique aqui](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Cifras-dispon%C3%ADveis) para ir para a wiki das cifras.
 
 ## 3- Utilitários.
 Ao clicar na terceira opção da tela principal, uma nova janela será aberta, parecida com a imagem abaixo:
