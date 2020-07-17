@@ -4,7 +4,7 @@ Os utilitários desse programa são implementações que tentam traduzir alguma 
 
 Para acessar um dos utilitários, basta clicar no botão do utilitário que desejar.
 
-Caso queira saber mais sobre o funcionamento de cada opção disponível nesse menu, logo abaixo estão disponíveis alguns links para as wikis dessas opções.
+Caso queira saber mais sobre o funcionamento de cada opção disponível nesse menu, logo abaixo estão disponíveis alguns links para os "wikis" dessas opções.
 
 ## Links
 
