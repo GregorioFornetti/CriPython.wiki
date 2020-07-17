@@ -4,7 +4,7 @@ Abaixo há uma imagem do "menu: adivinhador césar" com algumas regiões demarca
 
 Explicando cada área demarcada, temos:
 
-1 - Escolha o modo da cifra de césar que você deseja tentar traduzir. __OBS:__ caso a mensagem encriptada tenha mais letras do que caracteres especias, é mais interessante utilizar o modo "apenas letras". Caso a mensagem tenha vários caracteres especiais, a melhor opção é "vários caracteres".
+1 - Escolha o modo da cifra de césar que você deseja tentar traduzir. __OBS:__ caso a mensagem encriptada tenha mais letras do que caracteres especiais, é mais interessante utilizar o modo "apenas letras". Caso a mensagem tenha vários caracteres especiais, a melhor opção é "vários caracteres".
 
 2 - Nessa região você deve digitar a mensagem encriptada
 
