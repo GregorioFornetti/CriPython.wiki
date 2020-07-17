@@ -2,9 +2,9 @@ Os utilitários desse programa são implementações que tentam traduzir alguma 
 
 ![Menu utilitários](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Utilitarios.PNG?raw=true)
 
-Para acessar um dos utilitários, basta clicar no botão do utilitário que desejar.
+Para acessar um dos utilitários, basta clicar no botão do nome do utilitário que desejar.
 
-Caso queira saber mais sobre o funcionamento de cada opção disponível nesse menu, logo abaixo estão disponíveis alguns links para os "wikis" dessas opções.
+Caso queira saber mais sobre o funcionamento de cada opção disponível nesse menu, logo abaixo estão disponíveis alguns links para as "wikis" dessas opções.
 
 ## Links
 
