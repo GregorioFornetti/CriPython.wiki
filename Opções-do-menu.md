@@ -26,13 +26,6 @@ Ao clicar na terceira opção da tela principal, uma nova janela será aberta, p
 
 Nessa janela você encontrará as opções de utilitários disponíveis no programa. Caso tenha alguma dúvida sobre o que são os utilitários nesse programa, [clique aqui]() para ir para a wiki dos utilitários.
 
-## 4- Testes automatizados
-Ao clicar na quarta opção da tela principal, você será enviado para outra janela, igual á imagem abaixo:
-
-![testes automatizados](https://github.com/GregorioFornetti/Cripythongrafia/blob/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Testes.PNG)
-
-Clique no botão "testar" para realizar os testes nas cifras que estão disponíveis no programa. Após isso, todos os testes apareceram na região central da tela. Você pode utilizar esses testes como exemplos para entender melhor como funcionam algumas das cifras desse programa.
-
 ## 5 - Ajuda
 Ao clicar nessa opção você será redirecionado para a pagina web da wiki do programa (essa que você está lendo agora =P).
 
