@@ -3,13 +3,23 @@ Essa cifra consiste em trocar cada letra do alfabeto por alguma outra letra. Por
 Abaixo será explicado quais chaves são válidas para essa cifra e como elas funcionam.
 
 ## Chaves disponíveis
-Nesse tipo de cifra, a chave é dividida em duas partes: "letras mensagem comum" e "letras mensagem encriptada". Na primeira parte, você deve colocar as letras da mensagem comum que você deseja trocar (apenas letras sem acentos serão válidas). Na segunda parte, você deve colocar as letras que serão colocadas no lugar dos caracteres inseridos na primeira parte. Ambas as chaves não aceitam caracteres repetidos. Caso as chaves tenham tamanhos diferentes, elas serão recusadas.
+Nesse tipo de cifra, a chave é dividida em duas partes: "letras mensagem comum" e "letras mensagem encriptada". Existem dois casos de chaves aceitas por essa cifra, que serão explicados logo abaixo:
 
-__OBS:__ Caracteres de caixa alta e baixa serão considerados como a mesma coisa na chave. Por exemplo, se você colocar "Aa" na chave, ela será recusada por causa da repetição. Além disso, nesse modo de criptografia se você escolher trocar uma letra por qualquer outra, ambos os tipos de caixa (caixa alta e baixa) serão trocados.
+__Caso 1:__ ambas as chaves possuem todos os caracteres em comum (preferencialmente em ordem diferente). Nesse caso, todos caracteres da chave "letras mensagem comum" encontrados na mensagem, serão trocados pelos caracteres contidos na chave "letras mensagem encriptada". Para a tradução, o processo inverso acontecerá: todos caracteres da chave "letras mensagem encriptada" encontrados na mensagem, serão trocados pelos caracteres contidos na chave "letras mensagem comum".
+
+__EX:__ Considerando os seguintes valores: "letras mensagem comum" = abc e "letras mensagem encriptada" = cab, temos que toda vez que for encontrado a letra "a" na mensagem comum, ela será trocada por "c", "b" será trocado por "a" e "c" por "b". No caso da tradução, o "a" será trocado por "b", o "b" por "c", e o "c" por "b".
+
+__Caso 2:__ ambas as chaves possuem todos os caracteres em discordância (nenhuma possui um caractere igual a outra). Nesse caso, todos caracteres da chave "letras mensagem comum" encontrados na mensagem serão trocados pelos caracteres contidos na chave "letras mensagem encriptada", e todos os caracteres da chave "letras mensagem encriptada" encontrados na mensagem, serão trocadas pelos caracteres contidos na chave "letras mensagem comum". Para a tradução, o mesmo processo é aplicado.
+
+__EX:__ Considerando os seguintes valores: "letras mensagem comum" = a e "letras mensagem encriptada" = b, temos que toda vez que for encontrado a letra "a", ela será trocada por "b", e todo "b" será trocado por "a".
+
+__OBS 1:__ Caso tenha algum caractere repetido dentro de alguma das chaves, elas serão rejeitadas (ex: chave= "abcda"). Caso tenha algum caractere especial em alguma das chaves, elas também não serão aceitas (ex: chave="abcdé").
+
+__OBS 2:__ Caracteres de caixa alta e baixa serão considerados como a mesma coisa na chave. Por exemplo, se você colocar "Aa" na chave, ela será recusada por causa da repetição. Além disso, nesse modo de criptografia se você escolher trocar uma letra por qualquer outra, ambos os tipos de caixa (caixa alta e baixa) serão trocados.
 
 __EX:__ Se você escolher que "a" será trocado por "b", "A" será trocado por "B", e "a" será trocado por "b".
 
-__OBS2:__ Para a tradução dessa cifra, acontecerá um processo inverso: as "letras mensagem encriptada" que serão trocadas pelas "letras mensagem comum".
+__OBS 3:__ Para a tradução dessa cifra, acontecerá um processo inverso: as "letras mensagem encriptada" que serão trocadas pelas "letras mensagem comum".
 
 __EX:__ Se "a" for trocado por "b" para a encriptação, para a tradução "b" será trocado por "a".
 
