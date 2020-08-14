@@ -24,7 +24,22 @@ Ao clicar na terceira opção da tela principal, uma nova janela será aberta, p
 
 ![menu adivinhadores](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Sem%20modifica%C3%A7%C3%A3o/Menu_Utilitarios.PNG)
 
-Nessa janela você encontrará as opções de utilitários disponíveis no programa. Caso tenha alguma dúvida sobre o que são os utilitários nesse programa, [clique aqui]() para ir para a wiki dos utilitários.
+Nessa janela você encontrará as opções de utilitários disponíveis no programa. Caso tenha alguma dúvida sobre o que são os utilitários nesse programa, [clique aqui](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Utilit%C3%A1rios) para ir para a wiki dos utilitários.
+
+## 4- Opções
+Ao clicar na quarta opção, uma janela igual a imagem abaixo será aberta:
+
+![menu opções](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/tela_opcoes_modificado.png)
+
+Na imagem, os elementos dessa janela estão marcados em retângulos vermelhos enumerados. Cada elemento será explicado logo abaixo:
+
+1- __Temas:__ Nesse elemento é possível escolher um tema customizado para a interface do programa.
+
+2- __Idiomas:__ Nessa opção, e possível modificar o idioma dos textos da interface.
+
+3- __Chaves padrões:__ Nesse elemento você pode definir chaves padrões para as cifras disponíveis. Ao definir alguma chave, elas ficarão salvas no banco de dados do programa e poderá ser utilizadas depois nos menus de cifras ao clicar em "Utilizar chave padrão".
+
+4- __Outputs:__ Ao escolher uma nova configuração e clicar em "Aplicar", o programa rapidamente reiniciará para aplicar as novas configurações. Depois disso, aparecerá algumas mensagens na região do 4° retângulo, indicando se houve algum erro ou sucesso ao aplicar alguma configuração.
 
 ## 5 - Ajuda
 Ao clicar nessa opção você será redirecionado para a pagina web da wiki do programa (essa que você está lendo agora =P).
