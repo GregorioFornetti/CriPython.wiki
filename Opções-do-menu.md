@@ -35,7 +35,7 @@ Na imagem, os elementos dessa janela estão marcados em retângulos vermelhos en
 
 1- __Temas:__ Nesse elemento é possível escolher um tema customizado para a interface do programa.
 
-2- __Idiomas:__ Nessa opção, e possível modificar o idioma dos textos da interface.
+2- __Idiomas:__ Nessa opção, é possível modificar o idioma dos textos da interface.
 
 3- __Chaves padrões:__ Nesse elemento você pode definir chaves padrões para as cifras disponíveis. Ao definir alguma chave, elas ficarão salvas no banco de dados do programa e poderá ser utilizadas depois nos menus de cifras ao clicar em "Utilizar chave padrão".
 
