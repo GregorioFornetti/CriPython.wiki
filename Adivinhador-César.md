@@ -11,7 +11,7 @@ Explicando cada área demarcada, temos:
 3 - Após escolher o modo desejado e escrever a mensagem encriptada, clique em "executar" para que o programa tente achar a melhor tradução possível para essa mensagem. O resultado será mostrado nessa área.
 
 ## Funcionamento
-Essa implementação tentará descobrir a melhor tradução possível para uma mensagem encriptada pela cifra de César. Para isso, o programa tentará traduzir a mensagem com todas as chaves possíveis ("apenas letras": 26 chaves; "vários caracteres": 667 chaves) e analisará cada uma das mensagens traduzidas. Essa análise leva em conta a frequência de uso das letras do alfabeto português, e a mensagem traduzida que chegar mais perto dessa frequência será a mensagem mostrada pelo programa após a execução.
+Essa implementação tentará descobrir a melhor tradução possível para uma mensagem encriptada pela cifra de César. Para isso, o programa tentará traduzir a mensagem com todas as chaves possíveis ("apenas letras": 26 chaves; "vários caracteres": 667 chaves) e analisará cada uma das mensagens traduzidas. Essa análise leva em conta a frequência de uso das letras do alfabeto do idioma configurado em seu programa, e a mensagem traduzida que chegar mais perto dessa frequência será a mensagem mostrada pelo programa após a execução.
 
 __OBS 1:__ Mensagens longas podem demorar um longo tempo para serem analisadas.
 
@@ -47,4 +47,4 @@ X | 0,21%
 Y | 0,01%
 Z | 0,47%
 
-__OBS 4:__ Mensagens em uma língua diferente da portuguesa não serão bem traduzidas por essa implementação, pois as análises das mensagens são feitas baseadas nas frequências das letras em português.
+__OBS 4:__ A frequência de letras utilizada pelo programa varia com o idioma selecionado. Por exemplo, se você escolher o idioma inglês, a frequência de letras será da língua inglesa.
