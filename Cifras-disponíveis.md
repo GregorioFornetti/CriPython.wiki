@@ -1,5 +1,5 @@
 
-Até o momento, no programa, existem __4__ cifras: __cifra de César, cifra de substituição simples e cifra de Vigenère__
+Até o momento, no programa, existem __4__ cifras: __cifra de César, cifra de substituição simples, cifra de Vigenère e bases numéricas__
 
 Para saber mais sobre cada cifra disponível e como foram implementadas, logo abaixo estão disponíveis links para as paginas específicas de cada cifra.
 
