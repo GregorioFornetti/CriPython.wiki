@@ -1,5 +1,5 @@
 
-Até o momento, no programa, existem __3__ cifras: __cifra de César, cifra de substituição simples e cifra de Vigenère__
+Até o momento, no programa, existem __4__ cifras: __cifra de César, cifra de substituição simples e cifra de Vigenère__
 
 Para saber mais sobre cada cifra disponível e como foram implementadas, logo abaixo estão disponíveis links para as paginas específicas de cada cifra.
 
@@ -9,3 +9,5 @@ Para saber mais sobre cada cifra disponível e como foram implementadas, logo ab
 2- [Wiki __Substituição simples__](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Cifra-de-substitui%C3%A7%C3%A3o-simples)
 
 3- [Wiki __Cifra de Vigenère__](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Cifra-de-Vigen%C3%A8re)
+
+4- [Wiki __Bases numéricas__](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Bases-num%C3%A9ricas)
