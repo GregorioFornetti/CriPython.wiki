@@ -15,13 +15,15 @@ Para explicar melhor o funcionamento dessa opção de cifra, a explicação ser�
 
 ### Encriptação
 
-Para encriptar uma mensagem com essa opção de cifra, o programa coletará o __valor unicode__ de cada caractere da mensagem (na base decimal) e converterá esse número para a base numérica escolhida.
+Para encriptar uma mensagem com essa opção de cifra, o programa coletará o __valor unicode__ de cada caractere da mensagem (na base decimal) e converterá esse número para a base numérica escolhida (exceto para o decimal, que já vem convertido).
 
 __Exemplos:__
 
 __Binário:__ A = 65(na tabela unicode) = 1000001 | AB = 65 66 = 1000001 1000010
 
 __Octal:__ A = 65 = 101 | AB = 65 66 = 101 102
+
+__Decimal:__ A = 65 | AB = 65 66
 
 __Hexadecimal:__ A = 65 = 41 | AB = 65 66 = 41 42
 
@@ -34,6 +36,8 @@ __Exemplos:__
 __Binário:__ 1000001 = 65 = A | 1000001 1000010 = 65 66 = AB
 
 __Octal:__ 101 = 65 = A | 101 102 = 65 66 = AB
+
+__Decimal:__ 65 = A | 65 66 = AB
 
 __Hexadecimal:__ 41 = 65 = A | 41 42 = 65 66 = AB
 
