@@ -1,5 +1,6 @@
 # Janela da Base64
 ![janela da base numérica](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/Base_64_modificado.png)
+
 Na imagem acima, há algumas áreas demarcadas com retângulos vermelhos enumerados, que serão explicados logo abaixo:
 
 1-__Mensagem:__ Caso esteja no modo encriptação, digite uma mensagem qualquer nessa região para criar um código base64. Caso esteja no modo tradução, digite um código base64 nessa área para traduzir esse código para um texto comum.
