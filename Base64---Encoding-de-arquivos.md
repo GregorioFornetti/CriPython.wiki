@@ -2,7 +2,7 @@
 
 ![Imagem menu Codificação arquivos](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/Base64_arq_encoding1.PNG)
 
-Logo acima existe uma imagem do menu de codificação de arquivos Base64, e nessa imagem estão marcados algumas regiões com retângulos vermelhos enumerados. Explicando cada um deles, temos:
+Logo acima existe uma imagem do menu de codificação de arquivos Base64, e nessa imagem estão marcadas algumas regiões com retângulos vermelhos enumerados. Explicando cada um deles, temos:
 
 __1-Output:__ Após realizar todo processo de codificação do arquivo, nessa região aparecerá uma mensagem de sucesso ou erro.
 
