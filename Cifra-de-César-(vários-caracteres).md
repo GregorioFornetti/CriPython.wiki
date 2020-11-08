@@ -1,3 +1,7 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://www.youtube.com/watch?v=tbTEiApM2pc) para assistir um vídeo sobre a Cifra de César do modo vários caracteres.
+
+# Cifra de César - Vários caracteres
 
 Esse tipo de cifra de césar utilizará outros caracteres além de letras para a encriptação/tradução. Será utilizado, nesse tipo de criptografia, 668 caracteres que estão representados na [tabela unicode](https://unicode-table.com/pt/) dos valores 32 a 126 e 161 a 734. Para encriptar uma mensagem o valor do caractere encriptado será igual a soma da chave com o valor do caractere atual da mensagem.
 
