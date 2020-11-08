@@ -1,3 +1,7 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://www.youtube.com/watch?v=1jAndi6DWK8) para assistir um vídeo sobre a cifra de Substituição simples do modo apenas letras.
+
+# Substituição simples - Apenas letras
 
 Essa cifra consiste em trocar cada letra do alfabeto por alguma outra letra. Por exemplo, a cifra pode trocar o 'A' por 'Z', o 'B' por 'C',o 'C' por 'T', ou seja, trocar uma letra por outra qualquer que ainda não tenha sido utilizada.
 Abaixo será explicado quais chaves são válidas para essa cifra e como elas funcionam.
