@@ -1,3 +1,8 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://www.youtube.com/watch?v=I140dBjMOHc) para assistir um vídeo sobre a cifra de Substituição simples vários caracteres.
+
+# Substituição simples - Vários caracteres
+
 O modo vários caracteres da cifra de substituição simples consiste em trocar qualquer caractere da mensagem por algum outro a sua escolha. Por exemplo, você pode trocar o "A" por "!", o "t" por "L", o "k" por ".", etc. Agora, para fazer a tradução, basta fazer o processo inverso de trocas. Por exemplo, se você trocar o "a" por "b", para traduzir a mensagem você deve trocar o "b" por "a".
 
 ## Chaves disponíveis
