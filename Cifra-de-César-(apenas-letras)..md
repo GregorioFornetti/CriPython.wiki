@@ -1,4 +1,7 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://www.youtube.com/watch?v=GEuoySBo6W8) para assistir um vídeo sobre a Cifra de César do modo apenas letras.
 
+# Wiki Cifra de César
 A cifra de César é um tipo de cifra de substituição muito simples que consiste em "andar" cada letra presente na mensagem em um número dado pela chave. Para ficar mais claro como que funciona a cifra de César, abaixo estão disponíveis alguns exemplos.
 
 __OBS:__ Para a tradução, a chave passará por uma adaptação para que as letras da mensagem encriptada voltem ao normal. Para isso, o valor da nova chave será igual a: 26 - chave_antiga (ou seja, o valor da chave de tradução é o valor que faltava para a chave antiga completar 26). Essa nova chave será capaz de traduzir a mensagem, pois isso fará com que todos caracteres deem uma "volta no alfabeto" e voltem a ser as letras que eram antes.
