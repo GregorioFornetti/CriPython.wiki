@@ -1,3 +1,7 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/aJuuAhhlbmI) para assistir um vídeo sobre a cifra de Vigenère no modo vários caracteres.
+
+# Cifra de Vigenère - vários caracteres
 
 Essa opção da cifra de Vignère ao invés de utilizar apenas o alfabeto e seus valores (A=0,B=1...) será utilizados mais caracteres para a criptografia (ao todo 668 caracteres). Esses caracteres possuem códigos que são definidos pela [tabela unicode](https://unicode-table.com/pt/). Para encriptar uma mensagem, o caractere encriptado terá o valor igual a soma do valor do caractere da chave com o valor do caractere da mensagem atual.
 
