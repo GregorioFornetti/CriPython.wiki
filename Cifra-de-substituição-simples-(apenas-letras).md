@@ -1,5 +1,5 @@
 ## Vídeo tutorial
-Caso goste de assistir vídeos tutorias, [clique aqui](https://www.youtube.com/watch?v=1jAndi6DWK8) para assistir um vídeo sobre a cifra de Substituição simples do modo apenas letras.
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/_5O6MNqo6Ks) para assistir um vídeo sobre a cifra de Substituição simples do modo apenas letras.
 
 # Substituição simples - Apenas letras
 
