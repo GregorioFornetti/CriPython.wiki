@@ -1,5 +1,5 @@
 ## Vídeo tutorial
-Caso goste de assistir vídeos tutorias, [clique aqui](https://www.youtube.com/watch?v=I140dBjMOHc) para assistir um vídeo sobre a cifra de Substituição simples vários caracteres.
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/aTG9qtAUK5o) para assistir um vídeo sobre a cifra de Substituição simples vários caracteres.
 
 # Substituição simples - Vários caracteres
 
