@@ -1,5 +1,5 @@
 ## Vídeo tutorial
-Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/gyiN96W_oiA) para assistir um vídeo sobre a Cifra de Vigenère no modo apenas letras.
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/PBP2HB8cbLE) para assistir um vídeo sobre a Cifra de Vigenère no modo apenas letras.
 
 # Cifra de Vigenère - Apenas letras
 
