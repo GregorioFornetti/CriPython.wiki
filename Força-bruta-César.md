@@ -1,3 +1,8 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/MAZ5Xozdsws) para assistir um vídeo sobre a Cifra de César do modo apenas letras.
+
+# Força bruta César
+
 Logo abaixo existe uma imagem da tela do menu "Força bruta César", com algumas regiões marcadas com um retângulo vermelho:
 
 ![Menu Força Bruta César](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/For%C3%A7a_bruta_cesar.png)
