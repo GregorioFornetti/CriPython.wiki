@@ -1,3 +1,6 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/CkN-R2inSfU) para assistir um vídeo sobre a Cifra de César do modo apenas letras.
+
 # Janela da Base64
 ![janela da base numérica](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/Base_64_modificado.png)
 
