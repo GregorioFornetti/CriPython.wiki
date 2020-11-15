@@ -1,3 +1,8 @@
+## Vídeo tutorial
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/0DqEp-qFUec) para assistir um vídeo sobre a Cifra de César do modo apenas letras.
+
+# Adivinhador da cifra de César
+
 Abaixo há uma imagem do "menu: adivinhador césar" com algumas regiões demarcadas com um retângulo vermelho:
 
 ![Adivinhador César](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/Adivinhador_cesar.png)
