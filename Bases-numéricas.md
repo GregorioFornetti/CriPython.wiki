@@ -1,5 +1,5 @@
 ## Vídeo tutorial
-Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/108_48-T3iU) para assistir um vídeo sobre as bases numéricas.
+Caso goste de assistir vídeos tutorias, [clique aqui](https://www.youtube.com/watch?v=fmmFbodW9o8) para assistir um vídeo sobre as bases numéricas.
 
 # Janela das Bases numéricas
 ![imagem menu bases numéricas](https://raw.githubusercontent.com/GregorioFornetti/Cripythongrafia/master/Screenshots/Com%20modifica%C3%A7%C3%A3o/Bases_numericas_modificado.png)
