@@ -12,3 +12,9 @@ Caso queira saber mais sobre o funcionamento de cada opção disponível nesse m
 
 2 - [Adivinhador César](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Adivinhador-C%C3%A9sar) - Imprimirá a mensagem traduzida com maior chance de ser a correta.
 
+3 - [Conversor de Bases numéricas](https://github.com/GregorioFornetti/CriPython/wiki/Conversor-bases-num%C3%A9ricas) - Converte números entre as bases numéricas: binário, octal, decimal e hexadecimal
+
+4 - [Encoding de arquivos para base64](https://github.com/GregorioFornetti/CriPython/wiki/Base64---Encoding-de-arquivos) - Transforma arquivos em código base64
+
+5 - [Decoding de base54 para arquivos](https://github.com/GregorioFornetti/CriPython/wiki/Base64-Decoding-de-arquivos) - Transforma código base64 em arquivos.
+
