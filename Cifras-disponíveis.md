@@ -11,3 +11,7 @@ Para saber mais sobre cada cifra disponível e como foram implementadas, logo ab
 3- [Wiki __Cifra de Vigenère__](https://github.com/GregorioFornetti/Programa-criptografia/wiki/Cifra-de-Vigen%C3%A8re)
 
 4- [Wiki __Bases numéricas__](https://github.com/GregorioFornetti/Cripythongrafia/wiki/Bases-num%C3%A9ricas)
+
+5- [Wiki __UTF-8__](https://github.com/GregorioFornetti/CriPython/wiki/UTF-8)
+
+6- [Wiki __Base64__](https://github.com/GregorioFornetti/CriPython/wiki/Base64)
