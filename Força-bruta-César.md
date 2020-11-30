@@ -1,5 +1,5 @@
 ## Vídeo tutorial
-Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/MAZ5Xozdsws) para assistir um vídeo sobre a Cifra de César do modo apenas letras.
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/MAZ5Xozdsws) para assistir um vídeo sobre a força bruta César.
 
 # Força bruta César
 
