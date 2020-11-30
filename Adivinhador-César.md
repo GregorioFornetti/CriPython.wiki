@@ -1,5 +1,5 @@
 ## Vídeo tutorial
-Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/0DqEp-qFUec) para assistir um vídeo sobre a Cifra de César do modo apenas letras.
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/0DqEp-qFUec) para assistir um vídeo sobre o adivinhador cesar
 
 # Adivinhador da cifra de César
 
