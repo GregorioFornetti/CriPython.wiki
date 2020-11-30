@@ -1,5 +1,5 @@
 ## Vídeo tutotial
-Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/r3BCMii6140) para assistir um vídeo sobre a Cifra de César do modo apenas letras.
+Caso goste de assistir vídeos tutorias, [clique aqui](https://youtu.be/r3BCMii6140) para assistir um vídeo sobre o conversor de bases numéricas.
 
 # Conversor bases numéricas
 
