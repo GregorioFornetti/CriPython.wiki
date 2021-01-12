@@ -1,7 +1,7 @@
 # Introdução
-Cripythongrafia é um projeto sobre criptografia que tem o intuito de traduzir ou encriptar mensagens. O usuário que estiver usando o programa tem liberdade para escolher uma das cifras disponíveis e utiliza-la para encriptar/traduzir um texto, podendo ver na prática como que funcionam algumas cifras. Além disso, nesse programa existem os utilitários, que são implementações que tentam desvendar uma mensagem encriptada sem a sua chave de tradução. E para finalizar, outro objetivo desse projeto é explicar um pouco sobre o assunto cifras de criptografia.
+CriPython é um projeto sobre criptografia que tem o intuito de traduzir ou encriptar mensagens. O usuário que estiver usando o programa tem liberdade para escolher uma das cifras disponíveis e utiliza-la para encriptar/traduzir um texto, podendo ver na prática como que funcionam algumas cifras. Além disso, nesse programa existem os utilitários, que são implementações que tentam desvendar uma mensagem encriptada sem a sua chave de tradução. E para finalizar, outro objetivo desse projeto é explicar um pouco sobre o assunto cifras de criptografia.
 
-## Guia cripythongrafia
+## Guia CriPython
 Como um dos objetivos desse projeto é explicar sobre cifras de criptografia, foi criado um guia para esse programa que explica cada cifra implementada. Além disso, há explicações sobre as opções do menu e sobre os utilitários desse projeto. Logo abaixo, estão disponíveis links para alguns guias desse programa. 
 
 ## Videos tutorias
